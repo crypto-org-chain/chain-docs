@@ -46,7 +46,7 @@ _**Note:** the permission is strictly used to allow Keplr browser extension to c
     <figure><img src="../../.gitbook/assets/image (6).png" alt="" width="563"><figcaption></figcaption></figure>
 8.  Now select the chains you will manage with the Keplr wallet. Scroll down to select **Cronos POS**. <br>
 
-    <figure><img src="../../.gitbook/assets/image (7).png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/1_setup_select-chains.png" alt="" width="563"><figcaption></figcaption></figure>
 
     <figure><img src="../../.gitbook/assets/image (8).png" alt="" width="563"><figcaption></figcaption></figure>
 9. If you have selected EVM compatible chains such as Injective and Evmos, quit the Cosmos app on your Ledger Nano S and open the Ethereum app if you have it installed (install the Ethereum app on your Ledger device using the Ledger LIVE app).
@@ -69,23 +69,23 @@ Now we are going to use the Keplr Dashboard to Stake our **$CRO** tokens with a 
     <figure><img src="../../.gitbook/assets/image (13).png" alt="" width="354"><figcaption></figcaption></figure>
 2.  The Keplr Dashboard opens in a new browser window or tab. The chains listed on the left menu of the Dashboard are chains that have been set as “**Favorites'**'. If you do not see “**Cronos POS**” in the menu then click on “**Chains**”, a list of chains will appear on the main menu in the middle of the screen.<br>
 
-    <figure><img src="../../.gitbook/assets/ddimage_edited.png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/2_stake_dashboard-overview.png" alt="" width="563"><figcaption></figcaption></figure>
 3.  Now select **Cronos POS** from the menu. The details of your $CRO token holdings are now in the main view in the centre of the Dashboard. The “Stake” option is to the right of the screen. Go ahead and click the “**Stake**” button.<br>
 
-    <figure><img src="../../.gitbook/assets/image (15).png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/3_stake_staking-tab.png" alt="" width="563"><figcaption></figcaption></figure>
 4.  A new menu appears with a list of available **Validators**, along with details of: Voting Power, API % returns & Commission. Choose the option that best fits your needs.<br>
 
-    <figure><img src="../../.gitbook/assets/image (16).png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/4_stake_validator-list.png" alt="" width="563"><figcaption></figcaption></figure>
 5.  For this demo we will select the “**Starship**” Validator. Then click the “**Stake**” button at the bottom of the screen.<br>
 
-    <figure><img src="../../.gitbook/assets/image (17).png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/5_stake_validator-selected.png" alt="" width="563"><figcaption></figcaption></figure>
 6. In this scenario, we chose one of the top ten Validators. Therefore a dialog box appears encouraging us to help improve network decentralization by selecting another Validation lower down the list. For now, we will stay with our choice by clicking the button labeled “**Continue Staking**”. Then the “**Stake**” button on the next pop-up window.&#x20;
 7.  Next we need to “**Approve & Sign**“ the transaction by unlocking our Ledger Nano S device and opening the **Cosmos** app.<br>
 
     <figure><img src="../../.gitbook/assets/image (26).png" alt="" width="375"><figcaption></figcaption></figure>
 8.  ..…..and that's it! We have successfully Staked our **$CRO** tokens from our Ledger Nano S hardware wallet using the Keplr browser extension wallet & **Kepler Dashboard**.<br>
 
-    <figure><img src="../../.gitbook/assets/image (20).png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/6_stake_cronos-pos-page.png" alt="" width="563"><figcaption></figcaption></figure>
 
 ##
 
@@ -98,7 +98,7 @@ _Please note: claiming always incurs a transaction fee._
 1.  It is ideal that you claim the staking rewards regularly. One option is to redelegate these rewards for a compound effect. To claim your **$CRO** staking rewards, open the Keplr Browser Extension and click “**Manage Portfolio in Keplr Dashboard**''. Now plug in and unlock your Ledger Nano S device, then open the **COSMOS** app.\
     Make sure you have enough $CRO to cover the transaction fee. Now click the “**Claim**” button.<br>
 
-    <figure><img src="../../.gitbook/assets/image (21).png" alt="" width="563"><figcaption></figcaption></figure>
+    <figure><img src="../../.gitbook/assets/7_claim_cronos-pos-page.png" alt="" width="563"><figcaption></figcaption></figure>
 2.  A new window pop-up displays the details of the transaction with an “**Approve**” button at the bottom. Click “**Approve**”. The transaction details will be displayed on your Ledger Nano S device. Go ahead and “**Sign**” the transaction.<br>
 
     <figure><img src="../../.gitbook/assets/image (22).png" alt="" width="285"><figcaption></figcaption></figure>
